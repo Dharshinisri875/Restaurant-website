@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kovai Royal Biriyani</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <img src="logo.jpg" alt="Kovai Royal Biriyani Logo" class="nav-logo" />
+      <span class="nav-title">Kovai Royal Biriyani</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+      <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+      <li><a href="#menu" onclick="scrollToSection('menu')">Menu</a></li>
+      <li><a href="#location" onclick="scrollToSection('location')">Location</a></li>
+      <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== SECTION 1: HOME / HERO ===== -->
+  <section id="home" class="hero-section">
+    
+    <div class="hero-content">
+      <p class="hero-tagline">Feel the royal taste of spice magic</p>
+  
+      <h1 class="hero-title">Kovai Royal<br /><span>Biriyani</span></h1>
+      <p class="gold-text">Where every grain of rice tells a story of tradition</p>
+      <br>
+      <br>
+      <button class="find-us-btn" onclick="scrollToSection('location')">
+        <i class="fas fa-map-marker-alt"></i> Find Us
+      </button>
+    </div>
+    <div class="hero-scroll-hint">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: ABOUT ===== -->
+  <section id="about" class="about-section">
+    <div class="section-label">Our Story</div>
+    <div class="about-container">
+      <div class="about-text">
+        <h2 class="section-title">About <span class="gold-text">Us</span></h2>
+        <p class="about-desc">
+          Welcome to <strong>Kovai Royal Biriyani</strong>, where tradition meets taste. We proudly serve three authentic varieties of biriyani—Chennai Biriyani, Dindigul Biriyani, and Ambur Biriyani—each crafted with aromatic spices and time-honored recipes that capture the true essence of South Indian cuisine.
+        </p>
+        <p class="about-desc">
+          Beyond biriyani, we bring you a delightful selection of traditional dishes and flavorful starters, prepared with fresh ingredients and rich heritage flavors. At Kovai Royal Biriyani, every meal is made with passion to offer a delicious and memorable dining experience for food lovers of all ages.. From crispy dosas to silky appam,
+          from soulful biriyani to sweet Paalkolukattai — this is where Tamil Nadu comes to eat.
+        </p>
+        <div class="about-badges">
+          <div class="badge"><i class="fas fa-leaf"></i> Fresh Spices Daily</div>
+          <div class="badge"><i class="fas fa-heart"></i> Family Friendly</div>
+          <div class="badge"><i class="fas fa-star"></i> Pocket Friendly</div>
+        </div>
+      </div>
+      <div class="about-image-wrap">
+        <div class="about-img-3d">
+          <img src="image2.jpg" alt="About Kovai Royal Biriyani" class="about-img" />
+          <div class="img-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: MENU ===== -->
+  <section id="menu" class="menu-section">
+    <div class="section-label">What We Serve</div>
+    <h2 class="section-title center">Our Top <span class="gold-text">Menu</span></h2>
+    <p class="section-sub center">Hand-picked favourites loved by our royal guests</p>
+    <div class="menu-grid">
+
+  <div class="menu-card" style="--delay:0.1s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item1.jpg" alt="Chennai Biriyani" class="menu-item-img" />
+      </div>
+      
+      <h3>Chennai Biriyani</h3>
+      <p>A rich fusion of regional styles with layers of aromatic spice and slow-cooked meat that melts in your mouth.</p>
+      <div class="menu-tag">Biriyani</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:0.2s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item2.jpg" alt="Dindigul Biriyani" class="menu-item-img" />
+      </div>
+    
+      <h3>Dindigul Biriyani</h3>
+      <p>Bold, spicy, and made with seeraga samba rice, elevated with ghee and a signature spice blend.</p>
+      <div class="menu-tag">Biriyani</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:0.3s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item3.jpg" alt="Ambur Biriyani" class="menu-item-img" />
+      </div>
+      
+      <h3>Ambur Biriyani</h3>
+      <p>Mild and aromatic — crafted with seeraga samba rice and subtle spices that leave a lasting fragrance.</p>
+      <div class="menu-tag">Biriyani</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:0.4s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item4.jpg" alt="Chicken Curry Dosa" class="menu-item-img" />
+      </div>
+      
+      <h3>Chicken Curry Dosa</h3>
+      <p>Crispy golden dosa filled with a spiced, slow-cooked chicken curry — a street food dream elevated.</p>
+      <div class="menu-tag">Dosa</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:0.5s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item5.jpg" alt="Idli" class="menu-item-img" />
+      </div>
+      
+      <h3>Idli</h3>
+      <p>Soft, pillowy, steam-cooked idlis served with fresh sambar and chutneys — comfort in every bite.</p>
+      <div class="menu-tag">Tiffin</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:0.6s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item6.jpg" alt="Appam" class="menu-item-img" />
+      </div>
+      
+      <h3>Appam</h3>
+      <p>Lacy, crispy-edged appam with a fluffy centre — perfectly paired with our creamy coconut stew.</p>
+      <div class="menu-tag">Tiffin</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:0.7s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item7.jpg" alt="Mutton Curry Dosa" class="menu-item-img" />
+      </div>
+      
+      <h3>Mutton Curry Dosa</h3>
+      <p>Thin, crispy dosa loaded with rich, slow-simmered mutton curry — a legendary combination.</p>
+      <div class="menu-tag">Dosa</div>
+    </div>
+  </div>
+    <div class="menu-card" style="--delay:0.8s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item8.jpg" alt="Chappathi" class="menu-item-img" />
+      </div>
+      
+      <h3>Chappathi</h3>
+      <p>Soft, whole-wheat flatbread made fresh daily — best enjoyed with our rich vegetable or chicken kurma.</p>
+      <div class="menu-tag">Breads</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:0.9s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item9.jpg" alt="Idiappam" class="menu-item-img" />
+      </div>
+      
+      <h3>Idiappam</h3>
+      <p>Delicate rice noodle strings steamed to perfection — light, soft and heavenly with coconut milk or kurma.</p>
+      <div class="menu-tag">Tiffin</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:1.0s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item10.jpg" alt="Kal Dosa" class="menu-item-img" />
+      </div>
+      
+      <h3>Kal Dosa</h3>
+      <p>Thick, soft and spongy dosa cooked on a stone griddle — a traditional favourite served with sambar and chutney.</p>
+      <div class="menu-tag">Dosa</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:1.1s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item11.jpg" alt="Set Dosa & Vada Curry" class="menu-item-img" />
+      </div>
+      
+      <h3>Set Dosa & Vada Curry</h3>
+      <p>Three fluffy mini dosas served alongside a rich, golden vada curry — a classic Tamil Nadu breakfast combo.</p>
+      <div class="menu-tag">Dosa</div>
+    </div>
+  </div>
+
+  <div class="menu-card" style="--delay:1.2s">
+    <div class="menu-card-inner">
+      <div class="menu-img-wrap">
+        <img src="item12.jpg" alt="Parotta" class="menu-item-img" />
+      </div>
+      
+      <h3>Parotta</h3>
+      <p>Flaky, layered Kerala-style parotta cooked on a hot tawa — best paired with our signature salna or chicken curry.</p>
+      <div class="menu-tag">Breads</div>
+    </div>
+  </div>
+</div>
+
+
+    
+
+    <!-- ORDER ONLINE -->
+    <div class="order-section">
+      <h2 class="section-title center">Order <span class="gold-text">Online</span></h2>
+      <p class="section-sub center">Get our royal flavours delivered to your doorstep</p>
+      <div class="order-options">
+
+  <a href="https://www.zomato.com/coimbatore/kovai-royal-biriyani-peelamedu/order" target="_blank" class="order-card zomato-card">
+    <img src="https://b.zmtcdn.com/web_assets/b40b97e677bc7b2ca77c58c61db266fe1603954218.png" alt="Zomato" class="platform-logo" />
+    <span>Order on Zomato</span>
+    <i class="fas fa-arrow-right"></i>
+  </a>
+
+  <a href="https://www.swiggy.com/city/coimbatore/kovai-royal-biriyani-kamarajar-road-peelamedu-rest249523" target="_blank" class="order-card swiggy-card">
+  <div class="swiggy-text-logo">swiggy</div>
+  <span>Order on Swiggy</span>
+  <i class="fas fa-arrow-right"></i>
+</a>
+
+  
+</div>
+    </div>
+  </section>
+
+  <!-- ===== PETPOOJA ORDER MODAL ===== -->
+  <div class="modal-overlay" id="orderModal" onclick="closeOrderModalOutside(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeOrderModal()"><i class="fas fa-times"></i></button>
+      <h2>Order Direct 🍛</h2>
+      <p class="modal-sub">Fresh from our kitchen to your door</p>
+
+      <div id="menuItems" class="modal-menu-list">
+        <div class="loading-spinner"><i class="fas fa-spinner fa-spin"></i> Loading menu...</div>
+      </div>
+
+      <div id="cartSection" class="cart-section" style="display:none;">
+        <h3>Your Order</h3>
+        <div id="cartItems"></div>
+        <div class="cart-total">Total: ₹<span id="cartTotal">0</span></div>
+        <input type="text" id="customerName" placeholder="Your Name" class="order-input" />
+        <input type="tel" id="customerPhone" placeholder="Phone Number" class="order-input" />
+        <input type="text" id="customerAddress" placeholder="Delivery Address" class="order-input" />
+        <button class="place-order-btn" onclick="placeOrder()">
+          <i class="fas fa-check-circle"></i> Place Order
+        </button>
+      </div>
+
+      <div id="orderStatus" class="order-status" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- ===== SECTION 4: REVIEWS ===== -->
+  <section id="reviews" class="reviews-section">
+    <div class="section-label">Happy Guests</div>
+    <h2 class="section-title center">What Our <span class="gold-text">Customers Say</span></h2>
+    <div class="reviews-grid">
+
+      <div class="review-card">
+        <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="review-text">"I really enjoyed the ambience, food and service. They have appam, kozukattai, three styles of biriyani which are not available in other restaurants. The spices they use are authentic and doesn't hurt your stomach. My child enjoyed everything and the price is also pocket friendly."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">A</div>
+          <div>
+            <strong>Anitha Vignesh</strong>
+            <small>Verified Guest</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card featured-review">
+        <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="review-text">"Both quantity and quality of the food is worth for the price. The combo I had last week included mutton briyani (Dindigul style), chicken pakoda (half), bread halwa for around Rs.350, which has become my favourite. Also their Paalkolukattai is a must try. People were very humble in service and very helpful in handling my baby."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">O</div>
+          <div>
+            <strong>Oviya Sivakumar</strong>
+            <small>Verified Guest</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="review-text">"A Biryani Trio: Ambur (mild and aromatic with seeraga samba rice), Dindigul (bold and spicy with ghee), and Chennai (rich fusion of flavors). Starters like Chicken 65 and Pepper Chicken perfectly complement the biryanis. A must-visit for every food enthusiast!"</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">J</div>
+          <div>
+            <strong>Jayasurya</strong>
+            <small>Verified Guest</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5: LOCATION ===== -->
+  <section id="location" class="location-section">
+    <div class="section-label">Find Us</div>
+    <h2 class="section-title center">Our <span class="gold-text">Location</span></h2>
+    <p class="section-sub center">Come dine with us — we're easy to find!</p>
+    <div class="location-container">
+      <div class="location-info-card">
+        <div class="loc-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <strong>Address</strong>
+            <p>No : 386 B-1, Kamarajar Road, opp to Rhr hotel, Hopes to Singanallur road, Kamarajar Rd, Peelamedu, Hope College, Coimbatore, Tamil Nadu 641004</p>
+          </div>
+        </div>
+        <div class="loc-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <strong>Hours</strong>
+            <p>Tue – Sun (10:00 AM – 11:00 PM)</p>
+          </div>
+        </div>
+        <div class="loc-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <strong>Phone</strong>
+            <p>+91 98427 23891</p>
+          </div>
+        </div>
+        <a href="https://www.google.com/maps/place/kovai+royal+biriyani/@11.0211908,77.0196129,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba85762c76edf13:0x99247c483e8e3c3b!8m2!3d11.0211855!4d77.0221878!16s%2Fg%2F11fq8skk5p?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="directions-btn">
+          <i class="fas fa-directions"></i> Get Directions
+        </a>
+      </div>
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12911.327747443127!2d77.0222914!3d11.021204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba85762c76edf13%3A0x99247c483e8e3c3b!2skovai%20royal%20biriyani!5e1!3m2!1sen!2sin!4v1781976742184!5m2!1sen!2sin" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6: CONTACT / FOOTER ===== -->
+  <footer id="contact" class="footer-section">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="logo.jpg" alt="Logo" class="footer-logo" />
+        <h3 class="footer-name">Kovai Royal Biriyani</h3>
+        <p class="footer-tagline">Feel the royal taste of spice magic</p>
+      </div>
+
+      <div class="footer-nav">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+          <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+          <li><a href="#menu" onclick="scrollToSection('menu')">Menu</a></li>
+          <li><a href="#location" onclick="scrollToSection('location')">Location</a></li>
+          <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> kovairoyalbiriyani@email.com</p>
+        <p><i class="fas fa-phone"></i> +91 98427 23891</p>
+        <p><i class="fas fa-clock"></i> Tue–Sun (10:00 AM – 11:00 PM)</p>
+        <p><i class="fas fa-map-marker-alt"></i> No : 386 B-1, Kamarajar Road, opp to Rhr hotel, Hopes to Singanallur road, Kamarajar Rd, Peelamedu, Hope College, Coimbatore, Tamil Nadu 641004</p>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="https://www.instagram.com/kovairoyalbiriyani/" target="_blank" class="social-btn instagram">
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+          <a href="https://www.facebook.com/share/1927XntKdi/" target="_blank" class="social-btn facebook">
+            <i class="fab fa-facebook-f"></i> Facebook
+          </a>
+        </div>
+        <p class="social-note">Tag us in your food pics! 📸</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Kovai Royal Biriyani. All Rights Reserved.</p>
+      <p>Made with <i class="fas fa-heart" style="color:#ff6b6b;"></i> in Coimbatore</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" id="scrollTopBtn" onclick="scrollToSection('home')">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
